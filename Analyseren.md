@@ -1,0 +1,1 @@
+User Story: Als OBA lid wil ik na het zoeken details van een boek kunnen bekijken, om te beoordelen of ik het boek wil lezen.
